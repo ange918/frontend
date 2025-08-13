@@ -471,64 +471,7 @@ section {
     text-decoration: underline;
 }
 
-/* Certificates Section */
-.certificates {
-    background: var(--bg-darker);
-}
 
-.certificates-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-}
-
-.certificate-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: 1rem;
-    overflow: hidden;
-    transition: all 0.3s ease;
-}
-
-.certificate-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-}
-
-.certificate-image {
-    height: 200px;
-}
-
-.placeholder-certificate {
-    width: 100%;
-    height: 100%;
-    background: var(--gradient);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: 600;
-}
-
-.placeholder-certificate i {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-}
-
-.certificate-info {
-    padding: 1.5rem;
-}
-
-.certificate-info h3 {
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
-}
-
-.certificate-info p {
-    color: var(--text-secondary);
-}
 
 /* Tech Stack Section */
 .tech-categories {
@@ -774,9 +717,7 @@ section {
         grid-template-columns: 1fr;
     }
     
-    .certificates-grid {
-        grid-template-columns: 1fr;
-    }
+
 }
 
 @media (max-width: 480px) {

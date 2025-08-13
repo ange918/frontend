@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a personal portfolio website for a frontend developer, built as a static single-page application. The site showcases the developer's work, skills, and experience through various sections including an about page, portfolio gallery, certificates, tech stack, and contact form. It features a modern dark theme with purple accent colors and includes interactive elements like a guest book and animated statistics counters.
+This is a personal portfolio website for a frontend developer, built as a static single-page application. The site showcases the developer's work, skills, and experience through various sections including an about page, portfolio gallery, tech stack, and contact form. It features a modern dark theme with purple accent colors and includes interactive elements like a guest book and animated statistics counters.
 
 ## User Preferences
 
@@ -31,8 +31,8 @@ Preferred communication style: Simple, everyday language.
 ### Interactive Features
 - **Portfolio Filtering**: JavaScript-based filtering system for project categories
 - **Contact Form**: Client-side form handling with validation
-- **Guest Book**: Interactive guest book functionality with local storage or backend integration
-- **Statistics Counters**: Animated number counters for displaying achievements
+- **Guest Book**: Interactive guest book functionality with local storage
+- **Statistics Counters**: Animated number counters for displaying achievements (projects and years of experience)
 - **Scroll Animations**: Intersection Observer API for triggering animations on scroll
 
 ### File Organization
