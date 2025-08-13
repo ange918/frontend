@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', function() {
     initContactForm();
     initGuestBook();
     initStatCounters();
+    initTechStackAnimations();
+    initSocialLinksAnimations();
     loadGuestBookEntries();
 });
 
@@ -345,6 +347,52 @@ window.addEventListener('load', function() {
     }, 100);
 });
 
+// Initialize tech stack animations
+function initTechStackAnimations() {
+    const techItems = document.querySelectorAll('.tech-item');
+    
+    techItems.forEach((item, index) => {
+        // Add staggered entrance animation
+        item.style.animationDelay = `${index * 0.1}s`;
+        
+        // Add pulse effect on hover
+        item.addEventListener('mouseenter', function() {
+            this.style.animation = 'techPulse 0.6s ease-in-out';
+        });
+        
+        item.addEventListener('mouseleave', function() {
+            this.style.animation = '';
+        });
+        
+        // Add click effect
+        item.addEventListener('click', function() {
+            this.style.animation = 'techBounce 0.8s ease-in-out';
+            setTimeout(() => {
+                this.style.animation = '';
+            }, 800);
+        });
+    });
+}
+
+// Initialize social links animations
+function initSocialLinksAnimations() {
+    const socialLinks = document.querySelectorAll('.social-link');
+    
+    socialLinks.forEach((link, index) => {
+        // Add staggered entrance animation
+        link.style.animationDelay = `${index * 0.2}s`;
+        
+        // Add floating effect
+        link.addEventListener('mouseenter', function() {
+            this.style.animation = 'socialFloat 2s ease-in-out infinite';
+        });
+        
+        link.addEventListener('mouseleave', function() {
+            this.style.animation = '';
+        });
+    });
+}
+
 // Initialize particle effect for hero section (optional enhancement)
 function createParticles() {
     const hero = document.querySelector('.hero');
@@ -385,6 +433,16 @@ style.textContent = `
     @keyframes float {
         0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
         50% { transform: translateY(-20px) rotate(180deg); opacity: 1; }
+    }
+    
+    .tech-item {
+        animation: techSlideIn 0.6s ease-out forwards;
+        opacity: 0;
+    }
+    
+    .social-link {
+        animation: socialSlideIn 0.8s ease-out forwards;
+        opacity: 0;
     }
 `;
 document.head.appendChild(style);
